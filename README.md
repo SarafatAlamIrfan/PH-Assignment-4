@@ -1,4 +1,4 @@
-Job Application Tracker
+###Job Application Tracker###
 
 This is my job application tracker project. I made it with HTML, Tailwind CSS and JavaScript.
 
